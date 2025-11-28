@@ -1,0 +1,8 @@
+reportlab==4.2.5
+python-docx==1.1.2
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+Pillow==10.1.0
+# ReportLab for PDF conversion (Vercel-compatible)
+# docx2pdf==0.1.8  # Commented out - not available in Vercel environment
